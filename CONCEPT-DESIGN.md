@@ -7,7 +7,8 @@ Need statement is..
 
 |SI.no|Name|Division|Image|
 |-----|----|--------|-----|
-|1|Kartik|I div|![IMG_20230722_153105](https://github.com/BhargaviAK/Practice-repo/assets/145778746/97272c8e-25c6-44a4-a10f-afa4e7e540d1)|
+|1|Kartik|I div|![IMG_20230722_153105](https://github.com/BhargaviAK/Practice-repo/assets/145778746/6ba05fe9-7473-4fe1-80b8-453d1fecbbca)|
+
 
 
 
